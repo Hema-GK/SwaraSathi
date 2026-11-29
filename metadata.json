@@ -1,0 +1,6 @@
+{
+  "name": "SwaraSaathi",
+  "description": "Your Voice. Your Independence. A voice-first multilingual assistant for blind and low-vision users in India.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
